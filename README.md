@@ -35,7 +35,5 @@ class MarinaAlmeida:
 <img src="assets/titulo-contato.svg" width="100%" alt="Contato" />
 
 <p align="center">
-  <!-- Para ativar o link, troque a linha abaixo por:
-       <a href="COLE_AQUI_O_ENDERECO_DO_SEU_PERFIL"><b>LinkedIn: Marina Almeida</b></a> -->
-  <b>LinkedIn: Marina Almeida</b>
+  <a href="https://www.linkedin.com/in/marina-almeida-9a2359364/"><b>LinkedIn: Marina Almeida</b></a>
 </p>
