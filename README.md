@@ -15,7 +15,7 @@ class MarinaAlmeida:
 
 <img src="assets/titulo-stack.svg" width="100%" alt="Tecnologias e ferramentas" />
 
-<img src="assets/stack.svg" width="100%" alt="Front-end: TypeScript, React, Next.js, Tailwind CSS. Back-end: Python, Node.js, Express. Banco de dados: PostgreSQL. Versionamento e CI: Git, GitHub, GitHub Actions. Contêineres: Docker, Docker Compose. Testes: Vitest, Cypress." />
+<img src="assets/stack.svg" width="100%" alt="Front-end: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS. Back-end: Python, PHP, Node.js, NestJS. Banco de dados: SQL, MySQL, PostgreSQL. Versionamento e CI: Git, GitHub, GitHub Actions. Contêineres: Docker, Docker Compose. Testes: Vitest." />
 
 <br/><br/>
 
